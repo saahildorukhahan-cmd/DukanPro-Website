@@ -744,3 +744,25 @@ footer small {
         height: 45px;
     }
 }
+/* DukanPro User Guide */
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.guide-step .feature-icon {
+    font-weight: 800;
+}
+
+@media (max-width: 850px) {
+    .guide-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 620px) {
+    .guide-grid {
+        grid-template-columns: 1fr;
+    }
+}
