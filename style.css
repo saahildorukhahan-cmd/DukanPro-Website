@@ -766,3 +766,69 @@ footer small {
         grid-template-columns: 1fr;
     }
 }
+/* DukanPro FAQ Design */
+
+.faq-list {
+    max-width: 850px;
+    margin: 0 auto;
+    display: grid;
+    gap: 14px;
+}
+
+.faq-item {
+    background: #ffffff;
+    border: 1px solid #e5e8e5;
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    transition: 0.25s ease;
+}
+
+.faq-item:hover {
+    border-color: #D5A64A;
+    transform: translateY(-2px);
+}
+
+.faq-item summary {
+    color: #123B32;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    padding-left: 30px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    position: absolute;
+    left: 0;
+    top: -3px;
+    color: #D5A64A;
+    font-size: 24px;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item p {
+    color: #555;
+    line-height: 1.9;
+    margin: 14px 0 0;
+    font-size: 14px;
+}
+
+@media (max-width: 620px) {
+    .faq-item {
+        padding: 15px;
+    }
+
+    .faq-item summary {
+        font-size: 14px;
+    }
+}
