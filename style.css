@@ -722,3 +722,17 @@ footer small {
         height: 45px;
     }
 }
+/* پس‌زمینه سبز بخش اول سایت */
+.hero {
+    background: #123B32 !important;
+    color: #ffffff !important;
+}
+
+.hero h1,
+.hero p {
+    color: #ffffff;
+}
+
+.hero .gold {
+    color: #D5A64A !important;
+}
