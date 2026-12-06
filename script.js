@@ -1,23 +1,175 @@
+
 const translations = {
-fa:{navFeatures:"امکانات",navScreens:"تصاویر برنامه",navDownload:"دانلود",navSupport:"پشتیبانی",getApp:"دریافت برنامه",eyebrow:"مدیریت هوشمند دوکان",heroTitle:'دوکان خود را<br><span class="gold">حرفه‌ای مدیریت کنید</span>',heroText:"فروش، خرید، محصولات، مشتریان و گزارش‌های دوکان خود را در یک برنامه ساده و کاربردی مدیریت کنید.",downloadNow:"دانلود برنامه",seeFeatures:"مشاهده امکانات",androidNote:"ویژه موبایل اندروید",dashboard:"داشبورد",todaySales:"فروش امروز",sales:"فروش",products:"محصولات",customers:"مشتریان",reports:"گزارش‌ها",previewCaption:"نمایی از محیط برنامه",easyManage:"مدیریت آسان",featuresEyebrow:"امکانات کاربردی",featuresTitle:"همه چیز برای مدیریت دوکان",featuresText:"ابزارهای ضروری کسب‌وکار شما، یک‌جا و منظم.",fSales:"مدیریت فروش",fSalesText:"ثبت فروش و ساخت فاکتور به‌سادگی.",fStock:"مدیریت محصولات",fStockText:"کنترل موجودی و قیمت محصولات.",fCustomers:"مشتریان و قرض‌ها",fCustomersText:"ثبت مشتریان و پیگیری حساب‌ها.",fReports:"گزارش‌های مالی",fReportsText:"بررسی فروش، خرید و مصارف.",fPurchases:"مدیریت خرید",fPurchasesText:"ثبت خریدها و مدیریت تأمین‌کنندگان.",fExpenses:"مدیریت مصارف",fExpensesText:"ثبت و بررسی مصارف روزانه دوکان.",screensEyebrow:"محیط برنامه",screensTitle:"DukanPro را ببینید",screensText:"تصاویر واقعی برنامه را در این بخش اضافه می‌کنیم.",screenDashboard:"تصویر داشبورد",screenSales:"تصویر صفحه فروش",screenReports:"تصویر گزارش‌ها",downloadEyebrow:"شروع کنید",downloadTitle:"مدیریت دوکان را آسان‌تر کنید",downloadText:"نسخه اندروید DukanPro را دریافت کنید و کار با برنامه را آغاز نمایید.",apkButton:"دانلود مستقیم APK",telegramButton:"دانلود از تلگرام",downloadHint:"لینک‌های دانلود پس از آماده‌شدن نسخه نهایی اضافه می‌شوند.",supportEyebrow:"همراه شما هستیم",supportTitle:"نیاز به راهنمایی دارید؟",supportText:"برای آموزش نصب، فعال‌سازی و پاسخ به پرسش‌ها با ما تماس بگیرید.",footerText:"مدیریت هوشمند دوکان شما"},
-ps:{navFeatures:"ځانګړنې",navScreens:"د اپلیکیشن انځورونه",navDownload:"ډاونلوډ",navSupport:"ملاتړ",getApp:"اپلیکیشن ترلاسه کړئ",eyebrow:"د دوکان هوښیار مدیریت",heroTitle:'خپل دوکان<br><span class="gold">په مسلکي ډول اداره کړئ</span>',heroText:"پلور، پېرود، توکي، پېرودونکي او راپورونه په یوه ساده اپلیکیشن کې اداره کړئ.",downloadNow:"اپلیکیشن ډاونلوډ",seeFeatures:"ځانګړنې وګورئ",androidNote:"د Android موبایل لپاره",dashboard:"ډشبورډ",todaySales:"د نن پلور",sales:"پلور",products:"توکي",customers:"پېرودونکي",reports:"راپورونه",previewCaption:"د اپلیکیشن بڼه",easyManage:"اسانه مدیریت",featuresEyebrow:"ګټورې ځانګړنې",featuresTitle:"د دوکان د مدیریت ټول وسایل",featuresText:"ستاسو د کاروبار اړین وسایل په یوه ځای کې.",fSales:"د پلور مدیریت",fSalesText:"پلور ثبت او په اسانۍ رسید جوړ کړئ.",fStock:"د توکو مدیریت",fStockText:"د توکو زېرمه او بیې کنټرول کړئ.",fCustomers:"پېرودونکي او پورونه",fCustomersText:"پېرودونکي ثبت او حسابونه تعقیب کړئ.",fReports:"مالي راپورونه",fReportsText:"پلور، پېرود او لګښتونه وګورئ.",fPurchases:"د پېرود مدیریت",fPurchasesText:"پېرودونه او عرضه کوونکي اداره کړئ.",fExpenses:"د لګښتونو مدیریت",fExpensesText:"د دوکان ورځني لګښتونه ثبت کړئ.",screensEyebrow:"د اپلیکیشن بڼه",screensTitle:"DukanPro وګورئ",screensText:"د اپلیکیشن اصلي انځورونه به دلته اضافه کړو.",screenDashboard:"د ډشبورډ انځور",screenSales:"د پلور پاڼې انځور",screenReports:"د راپورونو انځور",downloadEyebrow:"پیل وکړئ",downloadTitle:"د دوکان مدیریت اسانه کړئ",downloadText:"د DukanPro Android نسخه ترلاسه کړئ او کار پیل کړئ.",apkButton:"APK مستقیم ډاونلوډ",telegramButton:"له ټیلیګرام څخه ډاونلوډ",downloadHint:"د وروستۍ نسخې له چمتو کېدو وروسته به لینکونه اضافه شي.",supportEyebrow:"موږ ستاسو ترڅنګ یو",supportTitle:"لارښوونې ته اړتیا لرئ؟",supportText:"د نصب، فعالولو او پوښتنو لپاره له موږ سره اړیکه ونیسئ.",footerText:"ستاسو د دوکان هوښیار مدیریت"},
-en:{navFeatures:"Features",navScreens:"App Screenshots",navDownload:"Download",navSupport:"Support",getApp:"Get the App",eyebrow:"SMART SHOP MANAGEMENT",heroTitle:'Manage Your Shop<br><span class="gold">Like a Professional</span>',heroText:"Manage sales, purchases, products, customers and reports in one simple, practical app.",downloadNow:"Download App",seeFeatures:"Explore Features",androidNote:"Made for Android",dashboard:"Dashboard",todaySales:"Today's Sales",sales:"Sales",products:"Products",customers:"Customers",reports:"Reports",previewCaption:"App interface preview",easyManage:"Easy management",featuresEyebrow:"POWERFUL FEATURES",featuresTitle:"Everything Your Shop Needs",featuresText:"Essential tools for your business, organized in one place.",fSales:"Sales Management",fSalesText:"Record sales and create invoices easily.",fStock:"Product Management",fStockText:"Track product stock and prices.",fCustomers:"Customers & Credit",fCustomersText:"Save customers and track their balances.",fReports:"Financial Reports",fReportsText:"Review sales, purchases and expenses.",fPurchases:"Purchase Management",fPurchasesText:"Record purchases and manage suppliers.",fExpenses:"Expense Management",fExpensesText:"Record and review daily shop expenses.",screensEyebrow:"APP PREVIEW",screensTitle:"Explore DukanPro",screensText:"Real app screenshots will be added here.",screenDashboard:"Dashboard screenshot",screenSales:"Sales screen screenshot",screenReports:"Reports screenshot",downloadEyebrow:"GET STARTED",downloadTitle:"Make Shop Management Easier",downloadText:"Get the DukanPro Android app and start managing your shop.",apkButton:"Download APK",telegramButton:"Download on Telegram",downloadHint:"Download links will be added when the final release is ready.",supportEyebrow:"WE ARE HERE TO HELP",supportTitle:"Need a Little Guidance?",supportText:"Contact us for installation, activation and support.",footerText:"Smart management for your shop"}
+fa: {
+navFeatures:"امکانات", navScreens:"تصاویر برنامه", navDownload:"دانلود", navSupport:"پشتیبانی",
+getApp:"دریافت برنامه", eyebrow:"مدیریت هوشمند دوکان",
+heroTitle:'دوکان خود را<br><span class="gold">حرفه‌ای مدیریت کنید</span>',
+heroText:"فروش، خرید، محصولات، مشتریان و گزارش‌های دوکان خود را در یک برنامه ساده و کاربردی مدیریت کنید.",
+downloadNow:"دانلود برنامه", seeFeatures:"مشاهده امکانات", androidNote:"ویژه موبایل اندروید",
+dashboard:"داشبورد", todaySales:"فروش امروز", sales:"فروش", products:"محصولات",
+customers:"مشتریان", reports:"گزارش‌ها", previewCaption:"نمایی از محیط برنامه",
+easyManage:"مدیریت آسان", featuresEyebrow:"امکانات کاربردی",
+featuresTitle:"همه چیز برای مدیریت دوکان",
+featuresText:"ابزارهای ضروری کسب‌وکار شما، یک‌جا و منظم.",
+fSales:"مدیریت فروش", fSalesText:"ثبت فروش و ساخت فاکتور به‌سادگی.",
+fStock:"مدیریت محصولات", fStockText:"کنترل موجودی و قیمت محصولات.",
+fCustomers:"مشتریان و قرض‌ها", fCustomersText:"ثبت مشتریان و پیگیری حساب‌ها.",
+fReports:"گزارش‌های مالی", fReportsText:"بررسی فروش، خرید و مصارف.",
+fPurchases:"مدیریت خرید", fPurchasesText:"ثبت خریدها و مدیریت تأمین‌کنندگان.",
+fExpenses:"مدیریت مصارف", fExpensesText:"ثبت و بررسی مصارف روزانه دوکان.",
+screensEyebrow:"محیط برنامه", screensTitle:"DukanPro را ببینید",
+screensText:"تصاویر واقعی برنامه را در این بخش مشاهده کنید.",
+screenDashboard:"تصویر داشبورد", screenSales:"تصویر صفحه فروش",
+screenReports:"تصویر گزارش‌ها", downloadEyebrow:"شروع کنید",
+downloadTitle:"مدیریت دوکان را آسان‌تر کنید",
+downloadText:"نسخه اندروید DukanPro را دریافت کنید و کار با برنامه را آغاز نمایید.",
+apkButton:"دانلود مستقیم APK", telegramButton:"دانلود از تلگرام",
+downloadHint:"نسخه اندروید DukanPro آماده دانلود است.",
+supportEyebrow:"همراه شما هستیم", supportTitle:"نیاز به راهنمایی دارید؟",
+supportText:"برای آموزش نصب، فعال‌سازی و پاسخ به پرسش‌ها با ما تماس بگیرید.",
+footerText:"مدیریت هوشمند دوکان شما"
+},
+
+ps: {
+navFeatures:"ځانګړنې", navScreens:"د اپلیکیشن انځورونه", navDownload:"ډاونلوډ",
+navSupport:"ملاتړ", getApp:"اپلیکیشن ترلاسه کړئ",
+eyebrow:"د دوکان هوښیار مدیریت",
+heroTitle:'خپل دوکان<br><span class="gold">په مسلکي ډول اداره کړئ</span>',
+heroText:"پلور، پېرود، توکي، پېرودونکي او راپورونه په یوه ساده اپلیکیشن کې اداره کړئ.",
+downloadNow:"اپلیکیشن ډاونلوډ", seeFeatures:"ځانګړنې وګورئ",
+androidNote:"د Android موبایل لپاره", dashboard:"ډشبورډ",
+todaySales:"د نن پلور", sales:"پلور", products:"توکي",
+customers:"پېرودونکي", reports:"راپورونه", previewCaption:"د اپلیکیشن بڼه",
+easyManage:"اسانه مدیریت", featuresEyebrow:"ګټورې ځانګړنې",
+featuresTitle:"د دوکان د مدیریت ټول وسایل",
+featuresText:"ستاسو د کاروبار اړین وسایل په یوه ځای کې.",
+fSales:"د پلور مدیریت", fSalesText:"پلور ثبت او په اسانۍ رسید جوړ کړئ.",
+fStock:"د توکو مدیریت", fStockText:"د توکو زېرمه او بیې کنټرول کړئ.",
+fCustomers:"پېرودونکي او پورونه", fCustomersText:"پېرودونکي ثبت او حسابونه تعقیب کړئ.",
+fReports:"مالي راپورونه", fReportsText:"پلور، پېرود او لګښتونه وګورئ.",
+fPurchases:"د پېرود مدیریت", fPurchasesText:"پېرودونه او عرضه کوونکي اداره کړئ.",
+fExpenses:"د لګښتونو مدیریت", fExpensesText:"د دوکان ورځني لګښتونه ثبت کړئ.",
+screensEyebrow:"د اپلیکیشن بڼه", screensTitle:"DukanPro وګورئ",
+screensText:"د اپلیکیشن اصلي انځورونه دلته وګورئ.",
+screenDashboard:"د ډشبورډ انځور", screenSales:"د پلور پاڼې انځور",
+screenReports:"د راپورونو انځور", downloadEyebrow:"پیل وکړئ",
+downloadTitle:"د دوکان مدیریت اسانه کړئ",
+downloadText:"د DukanPro Android نسخه ترلاسه کړئ او کار پیل کړئ.",
+apkButton:"APK مستقیم ډاونلوډ",
+telegramButton:"له ټیلیګرام څخه ډاونلوډ",
+downloadHint:"د DukanPro Android نسخه ډاونلوډ ته چمتو ده.",
+supportEyebrow:"موږ ستاسو ترڅنګ یو", supportTitle:"لارښوونې ته اړتیا لرئ؟",
+supportText:"د نصب، فعالولو او پوښتنو لپاره له موږ سره اړیکه ونیسئ.",
+footerText:"ستاسو د دوکان هوښیار مدیریت"
+},
+
+en: {
+navFeatures:"Features", navScreens:"App Screenshots", navDownload:"Download",
+navSupport:"Support", getApp:"Get the App", eyebrow:"SMART SHOP MANAGEMENT",
+heroTitle:'Manage Your Shop<br><span class="gold">Like a Professional</span>',
+heroText:"Manage sales, purchases, products, customers and reports in one simple, practical app.",
+downloadNow:"Download App", seeFeatures:"Explore Features",
+androidNote:"Made for Android", dashboard:"Dashboard",
+todaySales:"Today's Sales", sales:"Sales", products:"Products",
+customers:"Customers", reports:"Reports", previewCaption:"App interface preview",
+easyManage:"Easy management", featuresEyebrow:"POWERFUL FEATURES",
+featuresTitle:"Everything Your Shop Needs",
+featuresText:"Essential tools for your business, organized in one place.",
+fSales:"Sales Management", fSalesText:"Record sales and create invoices easily.",
+fStock:"Product Management", fStockText:"Track product stock and prices.",
+fCustomers:"Customers & Credit", fCustomersText:"Save customers and track their balances.",
+fReports:"Financial Reports", fReportsText:"Review sales, purchases and expenses.",
+fPurchases:"Purchase Management", fPurchasesText:"Record purchases and manage suppliers.",
+fExpenses:"Expense Management", fExpensesText:"Record and review daily shop expenses.",
+screensEyebrow:"APP PREVIEW", screensTitle:"Explore DukanPro",
+screensText:"View real screenshots of the application.",
+screenDashboard:"Dashboard screenshot", screenSales:"Sales screen screenshot",
+screenReports:"Reports screenshot", downloadEyebrow:"GET STARTED",
+downloadTitle:"Make Shop Management Easier",
+downloadText:"Get the DukanPro Android app and start managing your shop.",
+apkButton:"Download APK", telegramButton:"Download on Telegram",
+downloadHint:"The DukanPro Android version is ready to download.",
+supportEyebrow:"WE ARE HERE TO HELP",
+supportTitle:"Need a Little Guidance?",
+supportText:"Contact us for installation, activation and support.",
+footerText:"Smart management for your shop"
+}
 };
-const languageSelect=document.getElementById("language");
-function setLanguage(lang){const t=translations[lang]||translations.fa;document.documentElement.lang=lang;document.documentElement.dir=lang==="en"?"ltr":"rtl";document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(t[key]!==undefined)el.innerHTML=t[key]});languageSelect.value=lang;try{localStorage.setItem("dukanproSiteLanguage",lang)}catch(e){}}
-languageSelect.addEventListener("change",e=>setLanguage(e.target.value));
-try{setLanguage(localStorage.getItem("dukanproSiteLanguage")||"fa")}catch(e){setLanguage("fa")}
-document.getElementById("year").textContent=new Date().getFullYear();
-document.getElementById("menuToggle").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
-document.querySelectorAll(".nav a").forEach(a=>a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open")));
-/* Add your real links here before publishing. */
-const LINKS={
-apk:"https://github.com/saahildorukhahan-cmd/DukanPro-Website/releases/download/v1.0.0/DukanPro.apk",
-telegramDownload:"https://t.me/DukanProOfficial",
-telegramSupport:"https://t.me/DukanPro",
-whatsappSupport:"https://wa.me/93703506141"
+
+// Website language
+const languageSelect = document.getElementById("language");
+
+function setLanguage(lang) {
+    const t = translations[lang] || translations.fa;
+
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.dataset.i18n;
+        if (t[key] !== undefined) {
+            el.innerHTML = t[key];
+        }
+    });
+
+    if (languageSelect) languageSelect.value = lang;
+
+    try {
+        localStorage.setItem("dukanproSiteLanguage", lang);
+    } catch (e) {}
+}
+
+if (languageSelect) {
+    languageSelect.addEventListener("change", e => {
+        setLanguage(e.target.value);
+    });
+}
+
+try {
+    setLanguage(localStorage.getItem("dukanproSiteLanguage") || "fa");
+} catch (e) {
+    setLanguage("fa");
+}
+
+// Current year
+const yearElement = document.getElementById("year");
+if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+}
+
+// Mobile navigation
+const menuToggle = document.getElementById("menuToggle");
+const nav = document.getElementById("nav");
+
+if (menuToggle && nav) {
+    menuToggle.addEventListener("click", () => {
+        nav.classList.toggle("open");
+    });
+
+    document.querySelectorAll(".nav a").forEach(a => {
+        a.addEventListener("click", () => {
+            nav.classList.remove("open");
+        });
+    });
+}
+
+// Official DukanPro links
+const LINKS = {
+    apk: "https://github.com/saahildorukhahan-cmd/DukanPro-Website/releases/download/v1.0.0/DukanPro.apk",
+    telegramDownload: "https://t.me/DukanProOfficial",
+    telegramSupport: "https://t.me/DukanPro",
+    whatsappSupport: "https://wa.me/93703506141"
 };
-document.getElementById("apkLink").href=LINKS.apk||"#";
-document.getElementById("telegramDownload").href=LINKS.telegramDownload||LINKS.telegramSupport;
-document.getElementById("telegramSupport").href=LINKS.telegramSupport;
-document.getElementById("whatsappSupport").href=LINKS.whatsappSupport||"#";
+
+// Connect download and support buttons
+function setLink(id, url) {
+    const element = document.getElementById(id);
+    if (element && url) {
+        element.href = url;
+    }
+}
+
+setLink("apkLink", LINKS.apk);
+setLink("telegramDownload", LINKS.telegramDownload);
+setLink("telegramSupport", LINKS.telegramSupport);
+setLink("whatsappSupport", LINKS.whatsappSupport);
