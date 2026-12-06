@@ -11,7 +11,12 @@ document.getElementById("year").textContent=new Date().getFullYear();
 document.getElementById("menuToggle").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
 document.querySelectorAll(".nav a").forEach(a=>a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open")));
 /* Add your real links here before publishing. */
-const LINKS={apk:"",telegramDownload:"",telegramSupport:"https://t.me/DukanPro",whatsappSupport:""};
+const LINKS={
+apk:"https://github.com/saahildorukhahan-cmd/DukanPro-Website/releases/download/v1.0.0/DukanPro.apk",
+telegramDownload:"https://t.me/DukanProOfficial",
+telegramSupport:"https://t.me/DukanPro",
+whatsappSupport:""
+};
 document.getElementById("apkLink").href=LINKS.apk||"#";
 document.getElementById("telegramDownload").href=LINKS.telegramDownload||LINKS.telegramSupport;
 document.getElementById("telegramSupport").href=LINKS.telegramSupport;
