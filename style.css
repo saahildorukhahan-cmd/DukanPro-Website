@@ -61,3 +61,53 @@
         font-size: 15px;
     }
 }
+
+/* FINAL FIX - DukanPro Screenshots */
+
+.screen-placeholders {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+    max-width: 1100px !important;
+    gap: 35px !important;
+}
+
+.screen-placeholder {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 15px !important;
+    border: 1px solid #d5a64a !important;
+    border-radius: 18px !important;
+    overflow: visible !important;
+    background: #0b2923 !important;
+}
+
+.screen-placeholder img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    border-radius: 12px !important;
+}
+
+.screen-placeholder b {
+    display: block !important;
+    padding: 18px 5px !important;
+    color: #d5a64a !important;
+    font-size: 18px !important;
+    text-align: center !important;
+}
+
+@media (max-width: 600px) {
+    .screen-placeholder {
+        padding: 8px !important;
+    }
+
+    .screen-placeholder b {
+        font-size: 15px !important;
+    }
+}
