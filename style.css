@@ -131,9 +131,31 @@ select {
     grid-template-columns: 1.1fr .9fr;
     align-items: center;
     gap: 40px;
-    background: #fff;
-    color: var(--ink);
+    background: var(--green);
+    color: #ffffff;
     overflow: hidden;
+}
+
+.hero h1 {
+    color: #ffffff;
+}
+
+.hero-copy p {
+    color: #e0e9e3;
+}
+
+.hero .gold {
+    color: var(--gold);
+}
+
+.hero .eyebrow,
+.hero .trust-line {
+    color: #e0e9e3;
+}
+
+.hero .button-outline {
+    border-color: var(--gold);
+    color: var(--gold);
 }
 
 .hero-copy {
@@ -721,18 +743,4 @@ footer small {
         width: 130px;
         height: 45px;
     }
-}
-/* پس‌زمینه سبز بخش اول سایت */
-.hero {
-    background: #123B32 !important;
-    color: #ffffff !important;
-}
-
-.hero h1,
-.hero p {
-    color: #ffffff;
-}
-
-.hero .gold {
-    color: #D5A64A !important;
 }
