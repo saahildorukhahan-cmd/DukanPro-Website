@@ -111,3 +111,46 @@
         font-size: 15px !important;
     }
 }
+
+/* DukanPro - Extra Large Screenshot Frames */
+
+.screens.section {
+    padding-left: 2% !important;
+    padding-right: 2% !important;
+}
+
+.screen-placeholders {
+    width: 100% !important;
+    max-width: 1450px !important;
+    margin: 40px auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 40px !important;
+}
+
+.screen-placeholder {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    padding: 15px !important;
+    box-sizing: border-box !important;
+}
+
+.screen-placeholder img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+}
+
+@media (max-width: 600px) {
+    .screens.section {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    .screen-placeholder {
+        padding: 7px !important;
+    }
+}
