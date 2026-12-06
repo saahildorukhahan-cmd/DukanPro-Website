@@ -15,7 +15,7 @@ const LINKS={
 apk:"https://github.com/saahildorukhahan-cmd/DukanPro-Website/releases/download/v1.0.0/DukanPro.apk",
 telegramDownload:"https://t.me/DukanProOfficial",
 telegramSupport:"https://t.me/DukanPro",
-whatsappSupport:""
+whatsappSupport:"https://wa.me/93703506141"
 };
 document.getElementById("apkLink").href=LINKS.apk||"#";
 document.getElementById("telegramDownload").href=LINKS.telegramDownload||LINKS.telegramSupport;
