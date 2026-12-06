@@ -154,3 +154,57 @@
         padding: 7px !important;
     }
 }
+/* DukanPro - Restore Previous Appearance */
+
+.site-header {
+    background: #09271f;
+}
+
+.site-header .brand {
+    color: #ffffff;
+}
+
+.site-header .nav {
+    color: #e0e9e3;
+}
+
+.menu-toggle {
+    color: #ffffff;
+}
+
+.hero {
+    background: #ffffff;
+    color: #1b2d27;
+}
+
+.hero-copy p {
+    color: #718078;
+}
+
+.trust-line {
+    color: #718078;
+}
+
+.button-outline {
+    color: #123b32;
+    border-color: #123b32;
+}
+
+.phone {
+    background: #f6f5ed;
+    border: 5px solid #d5a64a;
+    box-shadow: 0 25px 70px #0002;
+    transform: none;
+}
+
+.phone-top {
+    background: #d5a64a;
+}
+
+.app-screen {
+    background: #f6f5ed;
+}
+
+.screens {
+    background: #f6f7f3;
+}
