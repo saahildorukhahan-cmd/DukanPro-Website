@@ -5,19 +5,25 @@
 [dir="ltr"] .hero-copy,[dir="ltr"] .section-heading{text-align:left}[dir="ltr"] .hero-copy p{margin-left:0;margin-right:auto}[dir="ltr"] .float-card{right:auto;left:0}
 @media(max-width:850px){.site-header{padding:0 5%;height:70px}.nav{gap:14px}.nav a{font-size:12px}.hero{padding:55px 7%;grid-template-columns:1fr;text-align:center}.hero-copy{margin:auto}.hero-copy p{margin:auto}.hero-buttons,.trust-line{justify-content:center}.hero-art{height:410px}.feature-grid{grid-template-columns:repeat(2,1fr)}.download-section{margin:50px 5%;padding:35px;flex-direction:column;text-align:center}.download-actions{width:100%;max-width:320px}.section{padding:65px 6%}}
 @media(max-width:620px){.site-header{height:66px}.header-actions .button{display:none}.menu-toggle{display:block}.nav{display:none;position:absolute;top:66px;right:0;left:0;background:white;padding:18px 7%;box-shadow:0 10px 20px #0001;flex-direction:column}.nav.open{display:flex}.nav a{font-size:14px;padding:7px}.brand{font-size:20px}.brand-mark{width:33px;height:33px}.hero{padding-top:48px}.hero h1{font-size:36px}.hero-art{height:390px}.phone{transform:scale(.9) rotate(-5deg)}.float-card{right:2%}.feature-grid,.screen-placeholders{grid-template-columns:1fr}.feature{padding:22px}.screen-placeholder{height:190px}.download-section h2{font-size:25px}.support-actions{flex-direction:column;align-items:stretch;max-width:300px;margin:auto}}
-/* DukanPro Full Screenshots */
+/* DukanPro - Large Full Screenshots */
+
 .screen-placeholders {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
-    margin-top: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+    max-width: 950px;
+    margin: 40px auto 0;
 }
 
 .screen-placeholder {
+    display: block;
+    width: 100%;
     background: #0b2923;
     border: 1px solid rgba(213, 166, 74, 0.4);
-    border-radius: 18px;
-    padding: 12px;
+    border-radius: 20px;
+    padding: 14px;
     overflow: hidden;
     text-align: center;
 }
@@ -26,34 +32,29 @@
     display: block;
     width: 100%;
     height: auto;
-    max-height: 600px;
+    max-height: none;
     object-fit: contain;
     object-position: center;
-    background: #ffffff;
     border-radius: 12px;
+    background: #ffffff;
 }
 
 .screen-placeholder b {
     display: block;
     color: #D5A64A;
-    padding: 14px 5px 5px;
-    font-size: 16px;
+    padding: 18px 5px 8px;
+    font-size: 18px;
 }
 
 @media (max-width: 600px) {
     .screen-placeholders {
-        grid-template-columns: 1fr;
-        gap: 22px;
+        gap: 25px;
+        padding: 0 5px;
     }
 
     .screen-placeholder {
-        padding: 10px;
-    }
-
-    .screen-placeholder img {
-        width: 100%;
-        height: auto;
-        max-height: none;
+        padding: 8px;
+        border-radius: 14px;
     }
 
     .screen-placeholder b {
