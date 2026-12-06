@@ -185,6 +185,32 @@
     color: #718078;
 }
 
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    direction: ltr;
+}
+
+.brand-logo {
+    display: block;
+    width: 165px;
+    height: 55px;
+    object-fit: contain;
+}
+
+footer .brand-logo {
+    width: 145px;
+    height: 48px;
+}
+
+@media (max-width: 600px) {
+    .brand-logo {
+        width: 135px;
+        height: 46px;
+    }
+}
+
 .button-outline {
     color: #123b32;
     border-color: #123b32;
